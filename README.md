@@ -170,3 +170,5 @@ a small markdown-and-agent port, not a full control plane.
 
 ## License
 GPL-3.0, same as the source repo (see LICENSE). Modified in Dec 2026: converted from Claude Code to OpenCode.
+
+Built with OpenCode and Claude.
