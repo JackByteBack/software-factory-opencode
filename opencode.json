@@ -1,0 +1,32 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "opencode/deepseek-v4.1-flash-free",
+  "small_model": "opencode/hy4-flash-free",
+  "share": "disabled",
+  "agent": {
+    "factory": {
+      "model": "opencode/deepseek-v4.1-flash-free"
+    },
+    "spec-writer": {
+      "model": "opencode/deepseek-v4.1-flash-free"
+    },
+    "builder": {
+      "model": "opencode/deepseek-v4.1-flash-free"
+    },
+    "reviewer-security": {
+      "model": "opencode/deepseek-v4.1-flash-free"
+    },
+    "approver": {
+      "model": "opencode/deepseek-v4.1-flash-free"
+    },
+    "reviewer-ui": {
+      "model": "opencode/deepseek-v4.1-flash-free"
+    },
+    "reviewer-ux": {
+      "model": "opencode/hy4-flash-free"
+    },
+    "reviewer-code": {
+      "model": "opencode/hy4-flash-free"
+    }
+  }
+}
