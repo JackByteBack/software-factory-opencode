@@ -2,7 +2,7 @@
 
 Port of `software-factory-claude-code` from zazencodes/zazencodes-season-3.
 
-Source: https://github.com/zazencodes/zazencodes-season-3/tree/main/src/software-factory-claude-code
+
 
 ## How it works
 ```
@@ -21,7 +21,8 @@ Each job runs in its own git worktree (`../<repo>-factory/<job-id>/`) on a
 | `.opencode/commands/factory.md` | `/factory` command |
 | `opencode.json` | Model for each agent |
 | `AGENTS.md` | Your project's commands (template, fill in) |
-| `factory/` | Backlog, dashboard, job folders |
+| `factory/` | Backlog, dashboard, example jobs, job folders |
+| `BUILD_PROMPT.md` | Original prompt that built the factory (reference only) |
 
 ## Test status
 Dry run on OpenCode 1.19.6 with a scripted fake model passed: parallel reviews,
@@ -31,10 +32,13 @@ one builder rework, merge. Not yet run with the real free models.
 1. `npm i -g opencode-ai`
 2. Copy everything here (including `.opencode/`) into your git repo root. If you
    already have AGENTS.md, opencode.json or .gitignore, merge them by hand.
-3. Fill in `AGENTS.md` with your real commands.
-4. Optional, for UI/UX review: `npm i -g agent-browser && agent-browser install`
-5. Commit on `main` (the factory branches from `main`).
-6. Run `opencode`, then `/factory <feature>`.
+3. Delete the two example jobs in `factory/jobs/` and reset
+   `factory/backlog.md` for your own features (example jobs stay tracked via
+   `.gitignore` exceptions).
+4. Fill in `AGENTS.md` with your real commands.
+5. Optional, for UI/UX review: `npm i -g agent-browser && agent-browser install`
+6. Commit on `main` (the factory branches from `main`).
+7. Run `opencode`, then `/factory <feature>`.
 
 ## Commands
     /factory <feature>
@@ -45,6 +49,10 @@ one builder rework, merge. Not yet run with the real free models.
 ## Dashboard
     cd factory && python3 -m http.server
 Open http://localhost:8000/dashboard.html
+
+Two example jobs are included so the board is not empty; delete them before
+using the factory for real. `BUILD_PROMPT.md` is the original prompt kept for
+reference (Claude Code syntax); ignore it when copying this folder.
 
 ## Claude Code -> OpenCode
 | Claude Code | OpenCode |

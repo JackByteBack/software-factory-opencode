@@ -1,2 +1,6 @@
 factory/jobs/*
 !factory/jobs/.gitkeep
+!factory/jobs/001-blog-reading-time/
+!factory/jobs/001-blog-reading-time/**
+!factory/jobs/002-not-found-page/
+!factory/jobs/002-not-found-page/**
