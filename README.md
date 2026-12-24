@@ -5,6 +5,9 @@
 
 Port of `software-factory-claude-code` from zazencodes/zazencodes-season-3.
 
+New to the factory? Follow the step-by-step [beginner guide](docs/beginner-guide.md)
+to use it in any repository.
+
 ## How it works
 ```
 feature -> spec-writer -> builder -> [security, ux, ui, code] -> wait for all
@@ -73,6 +76,7 @@ Every reviewer reads `AGENTS.md`, `spec.md`, `build.md`, the branch diff, and it
 | `factory/` | Backlog, dashboard, example jobs, job folders, `doctor.py` |
 | `factory/doctor.py` | Validates files, `opencode.json`, agent wiring and example jobs |
 | `docs/images/factory-overview.svg` | Workflow overview embedded above |
+| `docs/beginner-guide.md` | Step-by-step guide for using the factory in any repo |
 | `BUILD_PROMPT.md` | Original prompt that built the factory (reference only) |
 
 ## Test status
