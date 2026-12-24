@@ -163,5 +163,10 @@ a small markdown-and-agent port, not a full control plane.
 - [AlexPEClub/software-factory](https://github.com/AlexPEClub/software-factory) — issue-driven runner, per-job containers, playbook plus architecture/build/QA workflow, previews and metrics.
 - [piomin/ai-software-factory](https://github.com/piomin/ai-software-factory) — self-hosted OpenCode factory, Tekton/OpenShift, sandbox policy and the reference `factory-overview.svg` style.
 
+## Contributors
+- [JackByteBack](https://github.com/JackByteBack) — ported the factory to OpenCode and maintains this repo
+- [Claude](https://github.com/claude) (Anthropic) — original Claude Code factory workflow, ported here
+- [OpenCode](https://opencode.ai) — agent runtime, CLI and free-model orchestration
+
 ## License
 GPL-3.0, same as the source repo (see LICENSE). Modified in Dec 2026: converted from Claude Code to OpenCode.
