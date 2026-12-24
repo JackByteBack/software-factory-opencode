@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1256" viewBox="0 0 1600 1256">
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1F2A44"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1F9D55"/></marker>
+<marker id="aha" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#B45309"/></marker>
+</defs>
+<rect width="1600" height="1256" fill="#FFFFFF"/>
+<text x="24" y="38" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#1F2A44">Software Factory for OpenCode</text>
+<text x="24" y="62" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#5B6678">/factory -&gt; OpenCode orchestrator -&gt; spec -&gt; build -&gt; 4 parallel reviews -&gt; approver -&gt; merge to main, or needs-human</text>
+<rect x="30" y="100" width="215" height="468" rx="14" fill="#FFFFFF" stroke="#24292F" stroke-width="2.4"/>
+<g transform="translate(46,112) scale(0.7)"><rect x="3" y="7" width="42" height="34" rx="6" fill="none" stroke="#24292F" stroke-width="3.5"/><path d="M12 18 L19 24 L12 30 M25 30 H36" fill="none" stroke="#24292F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="92" y="138" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1F2A44">Main checkout</text>
+<rect x="46" y="160" width="183" height="86" rx="12" fill="#FFFFFF" stroke="#24292F" stroke-width="2.0"/>
+<text x="58" y="185" text-anchor="start" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#1F2A44">/factory &lt;feature&gt;</text>
+<text x="58" y="205" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">start a new job from a</text>
+<text x="58" y="220" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">feature request</text>
+<rect x="46" y="256" width="183" height="86" rx="12" fill="#FFFFFF" stroke="#24292F" stroke-width="2.0"/>
+<text x="58" y="281" text-anchor="start" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#1F2A44">/factory next</text>
+<text x="58" y="301" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">claim first unchecked</text>
+<text x="58" y="316" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">backlog item</text>
+<rect x="46" y="352" width="183" height="86" rx="12" fill="#FFFFFF" stroke="#24292F" stroke-width="2.0"/>
+<text x="58" y="377" text-anchor="start" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#1F2A44">/factory approve &lt;id&gt;</text>
+<text x="58" y="397" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">merge a needs-human job</text>
+<text x="58" y="412" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">once main is clean</text>
+<rect x="46" y="448" width="183" height="86" rx="12" fill="#FFFFFF" stroke="#24292F" stroke-width="2.0"/>
+<text x="58" y="473" text-anchor="start" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#1F2A44">/factory rework</text>
+<text x="58" y="493" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">&lt;job-id&gt; &lt;note&gt;: fresh</text>
+<text x="58" y="508" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">builder with feedback</text>
+<rect x="265" y="100" width="1310" height="468" rx="18" fill="#F4F8FF" stroke="#1E6FD9" stroke-width="2.2"/>
+<text x="285" y="124" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E6FD9">OPENCODE SESSION · ONE ORCHESTRATOR PER JOB</text>
+<text x="720" y="124" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#5B6678">+ GIT WORKTREE ../&lt;repo&gt;-factory/&lt;job-id&gt; ON factory/&lt;job-id&gt;</text>
+<path d="M229 203 H251 V262" fill="none" stroke="#1F2A44" stroke-width="3" marker-end="url(#ah)"/>
+<path d="M229 299 H251 V262" fill="none" stroke="#1F2A44" stroke-width="3" marker-end="url(#ah)"/>
+<path d="M251 262 H283" fill="none" stroke="#1F2A44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="285" y="190" width="190" height="145" rx="14" fill="#FFFFFF" stroke="#1E6FD9" stroke-width="2.6"/>
+<g transform="translate(299,204) scale(0.9167)"><circle cx="24" cy="10" r="5" fill="none" stroke="#1E6FD9" stroke-width="3.5"/><circle cx="10" cy="38" r="5" fill="none" stroke="#1E6FD9" stroke-width="3.5"/><circle cx="38" cy="38" r="5" fill="none" stroke="#1E6FD9" stroke-width="3.5"/><path d="M24 15 V26 M24 26 L12 34 M24 26 L36 34" fill="none" stroke="#1E6FD9" stroke-width="3.5" stroke-linecap="round"/></g>
+<text x="359" y="222" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1F2A44">Orchestrator</text>
+<text x="299" y="266" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#5B6678">spawns every agent</text>
+<text x="299" y="281" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#5B6678">only writer of job.json</text>
+<text x="299" y="296" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#5B6678">drives stages spec &gt; build</text>
+<text x="299" y="311" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#5B6678">&gt; review &gt; approve &gt; merge</text>
+<text x="299" y="328" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#5B6678" font-style="italic">DeepSeek V4.1 Flash Free</text>
+<line x1="477" y1="262" x2="498" y2="262" stroke="#1F2A44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="500" y="190" width="185" height="145" rx="14" fill="#FFFFFF" stroke="#1E6FD9" stroke-width="2.6"/>
+<g transform="translate(514,204) scale(0.9167)"><path d="M10 5 H29 L40 16 V43 H10 Z" fill="none" stroke="#1E6FD9" stroke-width="3.5" stroke-linejoin="round"/><path d="M29 5 V16 H40 M16 23 H33 M16 29 H33 M16 35 H26" fill="none" stroke="#1E6FD9" stroke-width="3" stroke-linecap="round"/></g>
+<text x="574" y="222" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1F2A44">spec-writer</text>
+<text x="514" y="266" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#5B6678">writes spec.md with</text>
+<text x="514" y="281" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#5B6678">testable acceptance criteria</text>
+<text x="514" y="296" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#5B6678">reads AGENTS.md for repo</text>
+<text x="514" y="311" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#5B6678">setup, tests, conventions</text>
+<text x="514" y="328" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#5B6678" font-style="italic">DeepSeek V4.1 Flash Free</text>
+<line x1="687" y1="262" x2="708" y2="262" stroke="#1F2A44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="710" y="190" width="195" height="145" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="3.2"/>
+<g transform="translate(724,204) scale(0.9167)"><rect x="4" y="6" width="40" height="36" rx="7" fill="#FEF3C7" stroke="#B45309" stroke-width="3"/><path d="M14 18 L21 24 L14 30 M25 30 H35" fill="none" stroke="#B45309" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="784" y="222" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1F2A44">builder</text>
+<text x="724" y="266" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.6" font-weight="400" fill="#5B6678">works in the job worktree</text>
+<text x="724" y="281" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.6" font-weight="400" fill="#5B6678">commits on factory/&lt;job-id&gt;</text>
+<text x="724" y="296" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.6" font-weight="400" fill="#5B6678">tests acceptance criteria</text>
+<text x="724" y="311" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.6" font-weight="400" fill="#5B6678">STATUS: READY | BLOCKED</text>
+<text x="724" y="328" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#5B6678" font-style="italic">DeepSeek V4.1 Flash Free</text>
+<path d="M907 262 H916" fill="none" stroke="#1F2A44" stroke-width="3"/>
+<line x1="916" y1="201" x2="916" y2="477" stroke="#1F2A44" stroke-width="3"/>
+<line x1="916" y1="201" x2="928" y2="201" stroke="#1F2A44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="916" y1="293" x2="928" y2="293" stroke="#1F2A44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="916" y1="385" x2="928" y2="385" stroke="#1F2A44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="916" y1="477" x2="928" y2="477" stroke="#1F2A44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="930" y="160" width="215" height="82" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.4"/>
+<g transform="translate(944,174) scale(0.75)"><path d="M24 5 L39 11 V24 C39 34 32 40 24 43 C16 40 9 34 9 24 V11 Z" fill="none" stroke="#0D9488" stroke-width="3.5" stroke-linejoin="round"/><path d="M17 24 L22 29 L32 18" fill="none" stroke="#0D9488" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="990" y="184" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1F2A44">reviewer-security</text>
+<text x="990" y="201" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#5B6678">round-N/review-security.md</text>
+<text x="990" y="216" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#1F2A44">VERDICT: PASS | CHANGES</text>
+<text x="990" y="231" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9.2" font-weight="400" fill="#5B6678" font-style="italic">DeepSeek V4.1 Flash Free</text>
+<rect x="930" y="252" width="215" height="82" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.4"/>
+<g transform="translate(944,266) scale(0.75)"><path d="M4 24 Q24 6 44 24 Q24 42 4 24 Z" fill="none" stroke="#0D9488" stroke-width="3.5" stroke-linejoin="round"/><circle cx="24" cy="24" r="6" fill="none" stroke="#0D9488" stroke-width="3.5"/></g>
+<text x="990" y="276" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1F2A44">reviewer-ux</text>
+<text x="990" y="293" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#5B6678">round-N/review-ux.md</text>
+<text x="990" y="308" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#1F2A44">VERDICT: PASS | CHANGES</text>
+<text x="990" y="323" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9.2" font-weight="400" fill="#5B6678" font-style="italic">Hy4 Flash Free</text>
+<rect x="930" y="344" width="215" height="82" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.4"/>
+<g transform="translate(944,358) scale(0.75)"><rect x="6" y="6" width="36" height="36" rx="5" fill="none" stroke="#0D9488" stroke-width="3.5"/><path d="M6 18 H42 M18 18 V42" fill="none" stroke="#0D9488" stroke-width="3.5"/></g>
+<text x="990" y="368" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1F2A44">reviewer-ui</text>
+<text x="990" y="385" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#5B6678">round-N/review-ui.md</text>
+<text x="990" y="400" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#1F2A44">VERDICT: PASS | CHANGES</text>
+<text x="990" y="415" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9.2" font-weight="400" fill="#5B6678" font-style="italic">DeepSeek V4.1 Flash Free</text>
+<rect x="930" y="436" width="215" height="82" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.4"/>
+<g transform="translate(944,450) scale(0.75)"><path d="M18 9 L8 24 L18 39 M30 9 L40 24 L30 39 M27 7 L21 41" fill="none" stroke="#0D9488" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="990" y="460" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1F2A44">reviewer-code</text>
+<text x="990" y="477" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#5B6678">round-N/review-code.md</text>
+<text x="990" y="492" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#1F2A44">VERDICT: PASS | CHANGES</text>
+<text x="990" y="507" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9.2" font-weight="400" fill="#5B6678" font-style="italic">Hy4 Flash Free</text>
+<line x1="1147" y1="201" x2="1156" y2="201" stroke="#1F2A44" stroke-width="3"/>
+<line x1="1147" y1="293" x2="1156" y2="293" stroke="#1F2A44" stroke-width="3"/>
+<line x1="1147" y1="385" x2="1156" y2="385" stroke="#1F2A44" stroke-width="3"/>
+<line x1="1147" y1="477" x2="1156" y2="477" stroke="#1F2A44" stroke-width="3"/>
+<line x1="1156" y1="201" x2="1156" y2="477" stroke="#1F2A44" stroke-width="3"/>
+<line x1="1156" y1="295" x2="1168" y2="295" stroke="#1F2A44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="1170" y="190" width="165" height="210" rx="14" fill="#FFFFFF" stroke="#24292F" stroke-width="2.4"/>
+<g transform="translate(1184,204) scale(0.625)"><circle cx="24" cy="24" r="19" fill="none" stroke="#24292F" stroke-width="4"/><path d="M17 15 V33 M31 15 V33" stroke="#24292F" stroke-width="4.5" stroke-linecap="round"/></g>
+<text x="1222" y="224" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1F2A44">WAIT FOR ALL</text>
+<text x="1184" y="252" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#5B6678">round done only when</text>
+<text x="1184" y="269" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#5B6678">all four review files</text>
+<text x="1184" y="286" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#5B6678">exist in round-N/</text>
+<text x="1184" y="303" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#5B6678">verdicts PASS/CHANGES</text>
+<line x1="1184" y1="316" x2="1320" y2="316" stroke="#D7DEE8" stroke-width="1.4"/>
+<text x="1184" y="334" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.8" font-weight="400" fill="#5B6678">Never resume the</text>
+<text x="1184" y="350" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.8" font-weight="400" fill="#5B6678">builder mid-round;</text>
+<text x="1184" y="366" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.8" font-weight="400" fill="#5B6678">each writes own file</text>
+<text x="1184" y="390" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#1F9D55">all PASS -&gt; approver</text>
+<line x1="1335" y1="262" x2="1353" y2="262" stroke="#1F2A44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="1355" y="190" width="205" height="145" rx="14" fill="#FFFFFF" stroke="#1F9D55" stroke-width="2.8"/>
+<g transform="translate(1369,204) scale(0.9167)"><rect x="5" y="7" width="38" height="38" rx="8" fill="#1F9D55"/><path d="M14 24 L21 31 L34 17" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1425" y="222" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1F2A44">approver</text>
+<text x="1369" y="266" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#5B6678">writes decision.md</text>
+<text x="1369" y="281" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#5B6678">APPROVE | ESCALATE</text>
+<text x="1369" y="296" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#5B6678">checks spec evidence and</text>
+<text x="1369" y="311" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#5B6678">all four round reviews</text>
+<text x="1369" y="328" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#5B6678" font-style="italic">DeepSeek V4.1 Flash Free</text>
+<path d="M1252 400 V548 H835 V337" fill="none" stroke="#B45309" stroke-width="2.8" marker-end="url(#ah)" stroke-dasharray="9 7"/>
+<rect x="804" y="536" width="420" height="24" rx="12" fill="#FFF7ED" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="1014" y="552" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#B45309">any CHANGES, resumes left: resume same builder with task_id (max 2 resumes)</text>
+<rect x="285" y="360" width="420" height="145" rx="14" fill="#F9FAFB" stroke="#C9CED6" stroke-width="1.6"/>
+<text x="303" y="386" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2A44">Along the way</text>
+<text x="301" y="408" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.0" font-weight="400" fill="#1F2A44">Agents get context from files, not chat; each writes only its own file.</text>
+<text x="301" y="426" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.0" font-weight="400" fill="#1F2A44">Reviewers: VERDICT: PASS | CHANGES. decision.md: APPROVE | ESCALATE.</text>
+<text x="301" y="444" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.0" font-weight="400" fill="#1F2A44">MAX_RESUMES = 2: up to 3 review rounds, then ESCALATE.</text>
+<text x="301" y="462" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.0" font-weight="400" fill="#1F2A44">Only Merge touches main; it must be clean and on main. Never pushes.</text>
+<text x="301" y="486" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9.6" font-weight="400" fill="#5B6678" font-style="italic">Repo commands live in AGENTS.md.</text>
+<path d="M730 337 V584 H985 V672 H1008" fill="none" stroke="#B45309" stroke-width="2.8" marker-end="url(#ah)" stroke-dasharray="8 6"/>
+<rect x="742" y="574" width="70" height="20" rx="10" fill="#FFF7ED" stroke="#F59E0B" stroke-width="1.2"/>
+<text x="777" y="588" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#B45309">BLOCKED</text>
+<path d="M1457 337 V613" fill="none" stroke="#1F9D55" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="1416" y="454" width="82" height="22" rx="11" fill="#ECFDF3" stroke="#1F9D55" stroke-width="1.2"/>
+<text x="1457" y="469" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1F9D55">APPROVE</text>
+<path d="M1385 337 V594 H1135 V612" fill="none" stroke="#B45309" stroke-width="2.8" marker-end="url(#ah)" stroke-dasharray="8 6"/>
+<rect x="1268" y="584" width="88" height="20" rx="10" fill="#FFF7ED" stroke="#F59E0B" stroke-width="1.2"/>
+<text x="1312" y="598" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#B45309">ESCALATE</text>
+<rect x="30" y="615" width="660" height="140" rx="14" fill="#F9FAFB" stroke="#C9CED6" stroke-width="1.6"/>
+<text x="48" y="642" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2A44">Job state &amp; dashboard</text>
+<text x="48" y="664.0" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#1F2A44">factory/jobs/&lt;job-id&gt;/:  job.json  ·  spec.md  ·  build.md  ·  decision.md  ·  round-N/review-*.md</text>
+<text x="48" y="680.5" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#1F2A44">job.json: id, feature, branch, worktree, stage, round, builder_task_id, reviews{security,ux,ui,code}</text>
+<text x="48" y="697.0" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#1F2A44">stages: spec &gt; build &gt; review &gt; approve &gt; merged | needs-human  ·  worktree setup counts as spec</text>
+<text x="48" y="713.5" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#1F2A44">dashboard: cd factory &amp;&amp; python3 -m http.server -&gt; http://localhost:8000/dashboard.html (polls 2 s)</text>
+<text x="48" y="730.0" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#1F2A44">parallel jobs: ports 5100+10n (builder), 5101+10n (ux), 5102+10n (ui)  ·  browser &lt;job-id&gt;-{builder,ux,ui}</text>
+<rect x="1010" y="615" width="250" height="140" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="3.4"/>
+<g transform="translate(1024,629) scale(0.9167)"><circle cx="24" cy="15" r="9" fill="#F59E0B"/><path d="M6 44 Q6 27 24 27 Q42 27 42 44 Z" fill="#F59E0B"/></g>
+<text x="1082" y="647" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1F2A44">needs-human</text>
+<text x="1024" y="683.0" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.6" font-weight="400" fill="#5B6678">branch + worktree kept</text>
+<text x="1024" y="698.5" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.6" font-weight="400" fill="#5B6678">read decision.md / build.md</text>
+<text x="1024" y="714.0" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.6" font-weight="400" fill="#5B6678">human: /factory approve | rework</text>
+<text x="1024" y="729.5" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.6" font-weight="400" fill="#5B6678">rework: fresh builder, resumes reset</text>
+<rect x="1340" y="615" width="220" height="140" rx="14" fill="#FFFFFF" stroke="#1F9D55" stroke-width="3.6"/>
+<g transform="translate(1354,629) scale(0.9167)"><rect x="5" y="5" width="38" height="38" rx="7" fill="#1F9D55"/><path d="M12 16 L15 19 L20 13 M12 26 L15 29 L20 23 M12 36 L15 39 L20 33" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M26 16 H37 M26 26 H37 M26 36 H37" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/></g>
+<text x="1412" y="647" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1F2A44">Merge to main</text>
+<text x="1354" y="676.0" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#5B6678">main clean + on main</text>
+<text x="1354" y="690.5" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#5B6678">git merge --no-ff</text>
+<text x="1354" y="705.0" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#5B6678">factory/&lt;job-id&gt;</text>
+<text x="1354" y="719.5" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#5B6678">remove worktree + branch</text>
+<text x="1354" y="734.0" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#5B6678">stage: merged · never pushes</text>
+<text x="30" y="786" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0D9488">REVIEW LENSES · FOUR REVIEWERS RUN IN PARALLEL · EACH WRITES ONE FILE PER ROUND</text>
+<text x="720" y="786" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#5B6678">WAIT FOR ALL: a round is complete only when all four review-*.md files exist</text>
+<rect x="30" y="798" width="374" height="205" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.4"/>
+<g transform="translate(46,813) scale(0.55)"><path d="M24 5 L39 11 V24 C39 34 32 40 24 43 C16 40 9 34 9 24 V11 Z" fill="none" stroke="#0D9488" stroke-width="3.5" stroke-linejoin="round"/><path d="M17 24 L22 29 L32 18" fill="none" stroke="#0D9488" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="78" y="836" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1F2A44">reviewer-security</text>
+<text x="46" y="863" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Access control: endpoints/queries check caller + ownership</text>
+<text x="46" y="880" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Input: validated before SQL, shell, paths and templates</text>
+<text x="46" y="897" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">XSS: raw HTML, markdown and user strings in DOM/URL/meta</text>
+<text x="46" y="914" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Data exposure: ids, emails, tokens, internal errors</text>
+<text x="46" y="931" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Payments &amp; identity: grants, webhook signatures, roles</text>
+<text x="46" y="948" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Abuse: public endpoints rate-limited · Secrets: no keys</text>
+<text x="46" y="965" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Dependencies: new packages needed and maintained</text>
+<rect x="420" y="798" width="374" height="205" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.4"/>
+<g transform="translate(436,813) scale(0.55)"><path d="M4 24 Q24 6 44 24 Q24 42 4 24 Z" fill="none" stroke="#0D9488" stroke-width="3.5" stroke-linejoin="round"/><circle cx="24" cy="24" r="6" fill="none" stroke="#0D9488" stroke-width="3.5"/></g>
+<text x="468" y="836" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1F2A44">reviewer-ux</text>
+<text x="436" y="863" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Flow does what the spec promises, with no dead ends</text>
+<text x="436" y="880" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Loading, empty and error states say something useful</text>
+<text x="436" y="897" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Signed-out, signed-in and role paths make sense</text>
+<text x="436" y="914" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Copy is short, plain and consistent with the app</text>
+<text x="436" y="931" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Accessibility: buttons, links, labels, focus, keyboard, alt</text>
+<text x="436" y="948" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Works at phone width</text>
+<text x="436" y="965" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Looks at pages with agent-browser session &lt;job-id&gt;-ux</text>
+<rect x="810" y="798" width="374" height="205" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.4"/>
+<g transform="translate(826,813) scale(0.55)"><rect x="6" y="6" width="36" height="36" rx="5" fill="none" stroke="#0D9488" stroke-width="3.5"/><path d="M6 18 H42 M18 18 V42" fill="none" stroke="#0D9488" stroke-width="3.5"/></g>
+<text x="858" y="836" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1F2A44">reviewer-ui</text>
+<text x="826" y="863" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Matches app tokens: colours, type scale, spacing, radii</text>
+<text x="826" y="880" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Uses the existing styling system, no one-off CSS/tokens</text>
+<text x="826" y="897" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Alignment, spacing rhythm and hierarchy hold up</text>
+<text x="826" y="914" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Nothing overflows at phone width</text>
+<text x="826" y="931" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Text contrast is readable</text>
+<text x="826" y="948" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Screenshots desktop + phone via session &lt;job-id&gt;-ui</text>
+<text x="826" y="965" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">No visual change -&gt; PASS</text>
+<rect x="1200" y="798" width="374" height="205" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.4"/>
+<g transform="translate(1216,813) scale(0.55)"><path d="M18 9 L8 24 L18 39 M30 9 L40 24 L30 39 M27 7 L21 41" fill="none" stroke="#0D9488" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1248" y="836" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1F2A44">reviewer-code</text>
+<text x="1216" y="863" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Correctness: spec requirements, edge cases, awaits, errors</text>
+<text x="1216" y="880" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Simplicity: smallest change; no hidden defaults/options</text>
+<text x="1216" y="897" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Reuse existing helpers, components and patterns</text>
+<text x="1216" y="914" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Repo conventions + comment density like neighbours</text>
+<text x="1216" y="931" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Docs updated (AGENTS.md and docs it lists)</text>
+<text x="1216" y="948" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Runs AGENTS.md tests/build/lint; lint changed files only</text>
+<text x="1216" y="965" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B6678">Commits: short one-liners, nothing stray committed</text>
+<text x="30" y="1038" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E6FD9">GATES, PERMISSIONS &amp; SAFETY</text>
+<rect x="30" y="1050" width="820" height="176" rx="14" fill="#F9FAFB" stroke="#C9CED6" stroke-width="1.6"/>
+<text x="48" y="1076" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2A44">Validation &amp; approval gates</text>
+<text x="48" y="1100" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#1F2A44">Builder: confirm branch; implement spec; test every acceptance criterion; run AGENTS.md tests, build and lint.</text>
+<text x="48" y="1117" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#1F2A44">Builder page checks: dev server on port; agent-browser session &lt;job-id&gt;-builder; write build.md STATUS: READY | BLOCKED.</text>
+<text x="48" y="1134" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#1F2A44">Builder commits explicit paths on factory/&lt;job-id&gt;; tree stays clean; no repo-wide lint --fix.</text>
+<text x="48" y="1151" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#1F2A44">Approver: every criterion has evidence + spot-check; all four final reviews PASS; merge-tree main &lt;branch&gt; has no conflicts.</text>
+<text x="48" y="1168" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#1F2A44">Approve only what it would merge; merge needs a clean main checkout; git merge --no-ff; remove worktree + branch; never push.</text>
+<text x="48" y="1185" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#1F2A44">ESCALATE if money/access/identity, deploy/CI/hosting/build scripts, DB schema/email/prod data/new dep, or business assumption.</text>
+<text x="48" y="1202" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#1F2A44">Orchestrator enforces WAIT FOR ALL and MAX_RESUMES = 2; exhausted CHANGES writes an ESCALATE decision.md; rework resets resumes.</text>
+<rect x="866" y="1050" width="704" height="176" rx="14" fill="#F9FAFB" stroke="#C9CED6" stroke-width="1.6"/>
+<text x="884" y="1076" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2A44">Permissions &amp; safety limits</text>
+<text x="884" y="1100" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#1F2A44">Shell: allowed except git push*  ·  Orchestrator edit: factory/jobs/* + backlog.md</text>
+<text x="884" y="1117" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#1F2A44">Edit: spec/reviewers/approver only factory/jobs/*  ·  builder allowed (rule: worktree only)</text>
+<text x="884" y="1134" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#1F2A44">External directory: only *-factory/* job worktree  ·  Task/subagent tool: only orchestrator</text>
+<text x="884" y="1151" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#1F2A44">Every worker has task: deny  ·  repo setup, dev server, tests and conventions come from AGENTS.md</text>
+<text x="884" y="1168" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#1F2A44">No OS or network sandbox: agents run with your user permissions; keep secrets out and read diffs.</text>
+<text x="884" y="1185" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#1F2A44">Free models are weaker than Opus: read decision.md and the diff before trusting auto-merge; or always ESCALATE.</text>
+<text x="884" y="1202" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#1F2A44">Setup check: python3 factory/doctor.py validates files, opencode.json, agents and model wiring.</text>
+<g id="flow">
+<circle r="6" fill="#1E6FD9" stroke="#FFFFFF" stroke-width="2"><animateMotion dur="9s" begin="0s" repeatCount="indefinite" path="M251 262 H1355"/></circle>
+<circle r="6" fill="#F59E0B" stroke="#FFFFFF" stroke-width="2"><animateMotion dur="6s" begin="2s" repeatCount="indefinite" path="M1252 400 V548 H835 V337"/></circle>
+<circle r="6" fill="#1F9D55" stroke="#FFFFFF" stroke-width="2"><animateMotion dur="4s" begin="1s" repeatCount="indefinite" path="M1457 337 V613"/></circle>
+</g>
+</svg>
