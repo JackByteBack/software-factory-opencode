@@ -5,6 +5,16 @@ permission:
   "read": allow
   "glob": allow
   "grep": allow
+  "rea_*": allow
+  "context7_*": allow
+  "playwright_*": allow
+  "github_*": allow
+  "repomix_*": allow
+  "graphify_*": allow
+  "dembrandt_*": allow
+  "awwwards_*": allow
+  "supabase_*": allow
+  "neon_*": allow
   "bash":
     "*": allow
     "git push*": deny
@@ -48,6 +58,15 @@ Pass `--session <job-id>-ux` on every `agent-browser` call, so other jobs'
 reviewers never drive your browser. Don't sign in or submit forms: the dev
 server may talk to real services. When you're done, run
 `agent-browser --session <job-id>-ux close` and stop the dev server.
+
+## REA tools
+
+When the job involves a web, Electron or native app artifact, REA MCP tools
+(`rea_*`, see `docs/rea-tools.md`) can capture behavior and assets passively:
+`rea_inspect_web_page`, `rea_capture_web_screenshot`,
+`rea_inspect_web_event_listeners`, `rea_analyze_web_bundle`, or
+`rea_observe_native_ui` for native apps. Use them with `agent-browser` when they
+help verify a flow, and record Evidence ids and limitations in `review-ux.md`.
 
 ## What to look for
 

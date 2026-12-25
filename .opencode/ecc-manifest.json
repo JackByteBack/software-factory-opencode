@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "source": "https://github.com/affaan-m/ECC",
+  "ecc_version": "2.2.3",
+  "ecc_commit": "88e768f",
+  "generated_by": "factory/convert_ecc.py",
+  "counts": {
+    "agents": 72,
+    "commands": 105,
+    "skills": 329,
+    "advertised_skills": 11,
+    "rules": 122,
+    "scripts": 429
+  },
+  "model_aliases": {
+    "sonnet": "opencode/deepseek-v4.1-flash-free",
+    "opus": "opencode/deepseek-v4.1-flash-free",
+    "haiku": "opencode/hy4-flash-free"
+  },
+  "runtime": {
+    "scripts": ".opencode/scripts",
+    "dependencies": {
+      "zod": "4.6.7",
+      "@iarna/toml": "2.2.5",
+      "ajv": "8.20.0",
+      "js-yaml": "5.5.0",
+      "sql.js": "1.16.0"
+    },
+    "metadata_dirs": [
+      "scripts",
+      "manifests",
+      "schemas",
+      "contexts",
+      "hooks",
+      ".claude-plugin"
+    ]
+  }
+}

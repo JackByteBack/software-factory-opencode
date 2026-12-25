@@ -3,6 +3,56 @@
   "model": "opencode/deepseek-v4.1-flash-free",
   "small_model": "opencode/hy4-flash-free",
   "share": "disabled",
+  "instructions": [
+    ".opencode/instructions/INSTRUCTIONS.md",
+    ".opencode/rules/common/*.md",
+    ".opencode/rules/typescript/*.md"
+  ],
+  "mcp": {
+    "rea": {
+      "type": "local",
+      "command": ["npx", "-y", "rea-agents@6.8.0", "mcp"]
+    },
+    "context7": {
+      "type": "remote",
+      "url": "https://mcp.context7.com/mcp"
+    },
+    "playwright": {
+      "type": "local",
+      "command": ["npx", "-y", "@playwright/mcp@latest"]
+    },
+    "github": {
+      "type": "local",
+      "command": ["github-mcp"]
+    },
+    "repomix": {
+      "type": "local",
+      "command": ["npx", "-y", "repomix@latest", "--mcp"]
+    },
+    "graphify": {
+      "type": "local",
+      "command": ["graphify-mcp"]
+    },
+    "dembrandt": {
+      "type": "local",
+      "command": ["npx", "-y", "dembrandt", "mcp"]
+    },
+    "awwwards": {
+      "type": "local",
+      "command": ["npx", "-y", "awwwards-mcp"]
+    },
+    "supabase": {
+      "type": "remote",
+      "url": "https://mcp.supabase.com/mcp?project_ref=gmfvhiygrrxqqjhmorfq&features=docs%2Caccount%2Cdatabase%2Cdebugging%2Cdevelopment%2Cfunctions%2Cbranching%2Cfeedback%2Cnotebooks"
+    },
+    "neon": {
+      "type": "remote",
+      "url": "https://mcp.neon.tech/mcp",
+      "headers": {
+        "Authorization": "Bearer {env:NEON_API_KEY}"
+      }
+    }
+  },
   "agent": {
     "factory": {
       "model": "opencode/deepseek-v4.1-flash-free"

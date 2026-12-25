@@ -5,6 +5,16 @@ permission:
   "read": allow
   "glob": allow
   "grep": allow
+  "rea_*": allow
+  "context7_*": allow
+  "playwright_*": allow
+  "github_*": allow
+  "repomix_*": allow
+  "graphify_*": allow
+  "dembrandt_*": allow
+  "awwwards_*": allow
+  "supabase_*": allow
+  "neon_*": allow
   "bash":
     "*": allow
     "git push*": deny

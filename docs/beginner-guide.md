@@ -10,6 +10,11 @@ long as `AGENTS.md` says how to set up, run, test, build and lint your project.
 - [OpenCode](https://opencode.ai): `npm i -g opencode-ai`
 - Node or the runtime your project needs.
 - Optional, for UX/UI browser reviews: `npm i -g agent-browser && agent-browser install`
+- Optional, for reverse-engineering work: the REA MCP server is already in
+  `opencode.json` (`npx -y rea-agents@6.8.0 mcp`); it only needs Node/npx and
+  downloads on first use. External helpers it can drive (adb, Frida, GDB,
+  Rizin, Hopper, Ghidra, JEB, TShark, etc.) are detected from `PATH` or
+  `REA_*` env vars and are never installed by REA.
 
 ## 2. Copy the factory into your repo
 
@@ -37,6 +42,16 @@ Then copy or merge these files by hand (don't overwrite your existing setup):
 - Delete the example jobs in `factory/jobs/` and reset `factory/backlog.md` for
   your own features. If you copied this repo's `.gitignore` with example-job
   exceptions, remove those exception lines too.
+
+The copied `.opencode/` also includes the converted ECC catalog (72 subagents,
+105 commands, 329 skills, rules, instructions, hooks, tools and the vendored
+CLI runtime under `.opencode/scripts/`). ECC model aliases are mapped to the
+repo's models; `common/` and `typescript/` rules are auto-loaded via
+`opencode.json`, other language rules are reference-only. Run
+`npm install --prefix .opencode` once so the hooks plugin, tools and runtime
+scripts can load their dependencies (`@iarna/toml`, `ajv`, `js-yaml`, `sql.js`,
+`zod`); `node_modules` stays untracked. Details, AgentShield audit setup,
+conversion mapping and removal steps: [ecc.md](ecc.md).
 
 `BUILD_PROMPT.md` is optional historical reference; you can skip it.
 
@@ -91,10 +106,16 @@ port when a page needs checking.
 python3 factory/doctor.py
 ```
 
-It checks the agent files, `opencode.json`, the `/factory` command, the diagram
-and example jobs. Fix any `FAIL` lines. The `AGENTS.md` placeholder warning goes
-away once you fill it in. `agent-browser` is optional and only needed for UI/UX
-reviews.
+It checks the agent files, `opencode.json`, the `/factory` command, the
+converted ECC catalog (including manifest, runtime files, mapped agent models,
+auto-loaded rule globs and adapted commands), the diagram and example jobs. Fix
+any `FAIL` lines. The converter/doctor regression tests run with
+`python3 -m pytest -q factory/tests`. The `AGENTS.md` placeholder warning goes
+away once you fill it in. `agent-browser` is optional and only needed for
+UI/UX reviews; the `.opencode` npm warning goes away after
+`npm install --prefix .opencode`. For an AgentShield security audit, install a
+reviewed pinned `ecc-agentshield@1.6.0` (binary `agentshield`) and run
+`/security-scan .`; see [ecc.md](ecc.md#agentshield-security-audit).
 
 ## 5. Commit on `main`
 
@@ -219,6 +240,24 @@ same loop. To adapt it:
    `APPROVE` / `ESCALATE` first lines.
 4. Keep repo commands in `AGENTS.md` so any agent reads the same source of
    truth.
+
+## 11. Optional: REA reverse-engineering tools
+
+The factory also wires the REA MCP server (`rea-agents@6.8.0`), so any agent
+can inspect local binaries, app bundles, JavaScript/Electron apps, APKs, packet
+captures and more as `rea_*` tools. It is configured under `mcp.rea` in
+`opencode.json` and allowed in every agent with `"rea_*": allow`.
+
+- Check it: `opencode mcp list` should show `rea` connected.
+- Tool reference: [rea-tools.md](rea-tools.md) (229 tools grouped by area).
+- Typical use: ask the builder or a reviewer to "open the binary with
+  `rea_open_binary` and analyze function X with `rea_analyze_function`", or to
+  inspect an APK with `rea_inspect_android_package`.
+- It is optional: remove `mcp.rea` from `opencode.json` and the `"rea_*"`
+  permission lines from the agent files to take it out.
+- Other MCP servers (context7, playwright, github, repomix, graphify,
+  dembrandt, awwwards, supabase, neon) are wired the same way; see
+  [mcp-servers.md](mcp-servers.md) for what each needs and how to disable it.
 
 ## Quick reference
 

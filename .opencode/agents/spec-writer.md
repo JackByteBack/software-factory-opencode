@@ -5,6 +5,16 @@ permission:
   "read": allow
   "glob": allow
   "grep": allow
+  "rea_*": allow
+  "context7_*": allow
+  "playwright_*": allow
+  "github_*": allow
+  "repomix_*": allow
+  "graphify_*": allow
+  "dembrandt_*": allow
+  "awwwards_*": allow
+  "supabase_*": allow
+  "neon_*": allow
   "bash":
     "*": allow
     "git push*": deny
@@ -36,6 +46,16 @@ worktree. The job folder is in the main checkout; your one file goes there.
 2. Any doc AGENTS.md says to read before touching the area this feature lives in.
 3. The code the feature touches, in the worktree. Find the real files and
    components; don't guess at names.
+
+## When the feature touches an artifact REA can inspect
+
+If the feature involves a binary, archive, app bundle, APK, JavaScript bundle,
+packet capture or similar artifact, inspect it with the REA MCP tools (`rea_*`,
+reference in `docs/rea-tools.md`) instead of guessing. Open it with
+`rea_open_binary` or a one-shot `rea_inspect_*` tool, cite the returned Evidence
+(`evidence_id`, `confidence`, `limitations`) in Context, and release the
+provider with `rea_close_binary` when done. Prefer passive `inspect_*` tools;
+don't run dynamic/debugger tools just to write a spec.
 
 ## Write spec.md
 

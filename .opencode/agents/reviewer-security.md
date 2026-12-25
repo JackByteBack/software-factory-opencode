@@ -5,6 +5,16 @@ permission:
   "read": allow
   "glob": allow
   "grep": allow
+  "rea_*": allow
+  "context7_*": allow
+  "playwright_*": allow
+  "github_*": allow
+  "repomix_*": allow
+  "graphify_*": allow
+  "dembrandt_*": allow
+  "awwwards_*": allow
+  "supabase_*": allow
+  "neon_*": allow
   "bash":
     "*": allow
     "git push*": deny
@@ -39,6 +49,18 @@ checkout; your one file goes there.
    Read the changed files in full where the diff isn't enough.
 4. From round 2 on, your own `round-<N-1>/review-security.md`. Check whether
    each finding was fixed.
+
+## REA tools
+
+Use the REA MCP tools (`rea_*`, see `docs/rea-tools.md`) when the change ships
+or parses an artifact: binaries, app bundles, APKs, archives, JavaScript
+bundles, packet captures. Start with a one-shot `rea_inspect_*` tool or
+`rea_inspect_artifact`; use `rea_open_binary` for provider analysis and
+`rea_close_binary` when done. Check signature, entitlement, permission and
+secret exposure with the relevant tools (for example `rea_inspect_signature`,
+`rea_inspect_apk_signature`, `rea_inspect_android_package`). Report Evidence
+ids, confidence and limitations; never claim a finding the Evidence doesn't
+support.
 
 ## What to look for
 

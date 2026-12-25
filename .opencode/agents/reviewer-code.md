@@ -5,6 +5,16 @@ permission:
   "read": allow
   "glob": allow
   "grep": allow
+  "rea_*": allow
+  "context7_*": allow
+  "playwright_*": allow
+  "github_*": allow
+  "repomix_*": allow
+  "graphify_*": allow
+  "dembrandt_*": allow
+  "awwwards_*": allow
+  "supabase_*": allow
+  "neon_*": allow
   "bash":
     "*": allow
     "git push*": deny
@@ -44,6 +54,16 @@ checkout; your one file goes there.
 Run the validation commands AGENTS.md lists (tests, build, lint, type-check)
 for the areas the branch touches. Lint only the changed files, and never use a
 mode that rewrites files, such as `--fix`.
+
+## REA tools
+
+For changes that touch artifacts REA can read (binaries, bundles, APKs,
+archives, JavaScript, packet captures), use the REA MCP tools (`rea_*`, see
+`docs/rea-tools.md`) to inspect actual bytes instead of guessing: open with
+`rea_open_binary` or a one-shot `rea_inspect_*` tool, record `evidence_id`s and
+limitations in `review-code.md`, and release with `rea_close_binary`. Prefer
+static inspection; don't run dynamic or device tools unless the spec requires
+it.
 
 ## What to look for
 

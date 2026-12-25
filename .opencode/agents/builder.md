@@ -5,6 +5,16 @@ permission:
   "read": allow
   "glob": allow
   "grep": allow
+  "rea_*": allow
+  "context7_*": allow
+  "playwright_*": allow
+  "github_*": allow
+  "repomix_*": allow
+  "graphify_*": allow
+  "dembrandt_*": allow
+  "awwwards_*": allow
+  "supabase_*": allow
+  "neon_*": allow
   "bash":
     "*": allow
     "git push*": deny
@@ -66,6 +76,17 @@ command you ran and its result, or what the page showed.
   never drive your browser. Close it with
   `agent-browser --session <job-id>-builder close` and stop the dev server when
   you're done.
+
+## REA tools
+
+The REA MCP server is available (`rea_*` tools, see `docs/rea-tools.md`). Use
+it when the task touches a binary, archive, app bundle, APK, JavaScript bundle,
+packet capture or similar artifact: open it with `rea_open_binary` or a
+one-shot `rea_inspect_*` tool, base changes on the returned Evidence, and call
+`rea_close_binary` before finishing. Prefer static `inspect_*` and analysis
+tools; anything that runs a target or mutates a device/process is a last resort
+and must be reported in `build.md`. Keep `evidence_id` values and limitations in
+`build.md`.
 
 ## Commit
 

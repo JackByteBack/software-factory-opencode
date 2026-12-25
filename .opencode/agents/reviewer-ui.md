@@ -5,6 +5,16 @@ permission:
   "read": allow
   "glob": allow
   "grep": allow
+  "rea_*": allow
+  "context7_*": allow
+  "playwright_*": allow
+  "github_*": allow
+  "repomix_*": allow
+  "graphify_*": allow
+  "dembrandt_*": allow
+  "awwwards_*": allow
+  "supabase_*": allow
+  "neon_*": allow
   "bash":
     "*": allow
     "git push*": deny
@@ -51,6 +61,16 @@ screenshot the page at desktop and phone widths. Pass `--session <job-id>-ui` on
 every `agent-browser` call, so other jobs' reviewers never drive your browser.
 Don't sign in or submit forms. When you're done, run
 `agent-browser --session <job-id>-ui close` and stop the dev server.
+
+## REA tools
+
+When reviewing a built web, Electron or native UI artifact, REA MCP tools
+(`rea_*`, see `docs/rea-tools.md`) can inspect it without changing code:
+`rea_list_browser_targets` / `rea_inspect_web_page` for passive CDP
+inspection, `rea_capture_web_screenshot` or `rea_compare_web_screenshots` for
+visual diffs, `rea_analyze_web_bundle` for bundle/CSS assets, and
+`rea_inspect_desktop_application` for desktop app bundles. Use them alongside
+`agent-browser` when they fit, and keep Evidence ids in `review-ui.md`.
 
 ## What to look for
 
